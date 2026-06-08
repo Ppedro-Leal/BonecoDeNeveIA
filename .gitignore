@@ -1,0 +1,33 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets e imagens de treino
+dataset/
+dataset_mobs/
+capturas_camera/
+real/
+teste_real/
+
+# Resultados de treino do YOLO
+runs/
+*.cache
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
+
+# Modelos treinados
+*.pt
+!models/best.pt
+
+# IDE
+.vscode/
+.idea/
